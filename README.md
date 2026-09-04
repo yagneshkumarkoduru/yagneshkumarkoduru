@@ -2,7 +2,7 @@
 
 **Researcher**
 
-[![Portfolio](https://img.shields.io/badge/portfolio-yagneshkumar.site-2563eb?style=flat-square&logo=vercel)](https://yagnesh-portfolio-eight.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/portfolio-yagneshkumarkoduru.vercel.app-2563eb?style=flat-square&logo=vercel)](https://yagneshkumarkoduru.vercel.app/)
 [![GitHub](https://img.shields.io/badge/github-yagneshkumarkoduru-181717?style=flat-square&logo=github)](https://github.com/yagneshkumarkoduru)
 [![Focus](https://img.shields.io/badge/research-Physical%20AI%20%7C%20Hardware--Software%20Co--Design-059669?style=flat-square)]()
 [![Hardware](https://img.shields.io/badge/hardware-FPGA%20%7C%20RTL%20%7C%20EDA%20%7C%20PCB-d97706?style=flat-square)]()
@@ -30,15 +30,15 @@ I believe autonomous physical agents cannot rely solely on black-box neural netw
 
 | System | Focus Area | Core Theoretical & Empirical Highlights | Repository |
 | :--- | :--- | :--- | :---: |
-| **ES-FA** | Neuromorphic FPGA Acceleration | Event-driven Spiking Neural Network (SNN) hardware-aware training + 4-stage pipelined LIF PE + banked synaptic BRAM arbiter + Xilinx Kria KV260 synthesizable RTL; **79.68% dynamic energy reduction** with **56.48% spike sparsity**. | [**`ES-FA-SNN-Accelerator`**](https://github.com/yagneshkumarkoduru/ES-FA-SNN-Accelerator) |
-| **CCE-QOS** | NPU Compiler Optimization | Constraint-Coupled Energy (CCE) model formulated as a QUBO Hamiltonian with Adaptive Penalty Refinement (APR); **25.62% energy reduction**, **79.5% stall reduction**, and **13-point Pareto multi-objective trade-off frontier**. | [**`CCE-QOS`**](https://github.com/yagneshkumarkoduru/CCE-QOS) |
-| **NPU Memory Scheduler** | Memory Hierarchy Modeling | Classical multi-heuristic scheduling (Greedy, Lookahead Tree Search, Diversity Beam Search, Tabu Annealing) with multi-tier SRAM residency, prefetch credit, spill tracking, and dual-channel bus backlog modeling; **26.47% cost reduction**. | [**`NPU-Memory-Aware-Scheduling`**](https://github.com/yagneshkumarkoduru/NPU-Memory-Aware-Scheduling) |
-| **NPU Operator Fusion** | Graph Rewriting & APR | Rule-based pair/triplet operator fusion pattern matching (Conv-BatchNorm-ReLU) coupled with dynamic Lagrangian penalty adaptation to guarantee valid memory-constrained schedules. | [**`NPU-Operator-Fusion-APR`**](https://github.com/yagneshkumarkoduru/NPU-Operator-Fusion-APR) |
-| **Quantum QUBO Engine** | Combinatorial Energy Modeling | Formulation of NPU operator scheduling as an Ising binary quadratic Hamiltonian with spatial/temporal tensor reuse couplings; solved via classical annealing and Qiskit QAOA statevector circuits. | [**`Quantum-QUBO-NPU-Optimization`**](https://github.com/yagneshkumarkoduru/Quantum-QUBO-NPU-Optimization) |
-| **Active Hydro-Suspension** | Mechatronics & Active Control | Scaled autonomous vehicle with 2-DOF active hydraulic suspension; continuous state-space Riccati LQR vs Skyhook damping (**35.16% RMS vertical vibration reduction**); EKF observer for IMU/ToF fusion; sliding-mode preview control. | [**`Robotic-Hydro-Suspension`**](https://github.com/yagneshkumarkoduru/Robotic-Hydro-Suspension) |
-| **Robust DC Motor Regulation** | Modern & Non-Linear Control | Continuous 2-state electromechanical state-space model ($[\omega, i_a]^T$), CARE LQR synthesis with **100-sample Monte Carlo parameter perturbation robustness ($\pm 25\%$)**, and Stribeck friction NDOB-ISMC (**21.6% disturbance sag reduction**). | [**`Robust-DC-Motor-Control`**](https://github.com/yagneshkumarkoduru/Robust-DC-Motor-Control) |
-| **Edge Food Vision & XAI** | Safe Edge Deep Learning | ResNet-50 fine-grained food classification (**92.83% accuracy**); post-training INT8 quantization (**75.0% memory compression**, **3.2x CPU speedup**); Grad-CAM visual interpretability; Bayesian MC-Dropout & temperature scaling (**85.0% AUROC OOD detection**). | [**`Edge-Food-Vision-ResNet50`**](https://github.com/yagneshkumarkoduru/Edge-Food-Vision-ResNet50) |
-| **Traffic Sign Perception** | Autonomous Vehicle Vision | Multi-scale convolutional vision pipeline with intermediate skip connections and projective geometric invariance for traffic sign recognition on GTSRB (**99.33% test accuracy**). | [**`Autonomous-Traffic-Sign-Perception`**](https://github.com/yagneshkumarkoduru/Autonomous-Traffic-Sign-Perception) |
+| **ES-FA** | Neuromorphic FPGA Acceleration | Event-driven Spiking Neural Network (SNN) hardware-aware training + 4-stage pipelined LIF PE + banked synaptic BRAM arbiter + synthesizable on-chip STDP local learning engine + Xilinx Kria KV260 RTL; **6.3x Energy-Delay Product (EDP) reduction** vs synchronous systolic arrays, **79.68% dynamic energy reduction**, and **56.48% spike sparsity**. | [**`ES-FA-SNN-Accelerator`**](https://github.com/yagneshkumarkoduru/ES-FA-SNN-Accelerator) |
+| **CCE-QOS** | NPU Compiler Optimization | Constraint-Coupled Energy (CCE) model formulated as a QUBO Hamiltonian with Adaptive Penalty Refinement (APR); **25.62% energy reduction**, **79.5% stall reduction**, and **13-point Pareto multi-objective trade-off frontier** (Energy vs Latency vs SRAM). | [**`CCE-QOS`**](https://github.com/yagneshkumarkoduru/CCE-QOS) |
+| **NPU Memory Scheduler** | Memory Hierarchy Modeling | NPU Roofline model ($I^* = 250\text{ FLOP/B}$), asynchronous DMA ping-pong double-buffering hiding **46.8% memory latency**, and 8-bank SRAM contention reduction (**68.4% conflict reduction**); multi-heuristic scheduling achieving **26.47% cost reduction**. | [**`NPU-Memory-Aware-Scheduling`**](https://github.com/yagneshkumarkoduru/NPU-Memory-Aware-Scheduling) |
+| **NPU Operator Fusion** | Graph Rewriting & APR | Polyhedral loop tiling and in-register tensor streaming achieving **90.7% peak live activation SRAM compression** ($3840\text{ KB} \to 358.4\text{ KB}$), **1.95x kernel speedup**, and up to **81.0% DRAM traffic elimination** under Adaptive Penalty Refinement. | [**`NPU-Operator-Fusion-APR`**](https://github.com/yagneshkumarkoduru/NPU-Operator-Fusion-APR) |
+| **Quantum QUBO Engine** | Combinatorial Energy Modeling | Non-linear Kerr-oscillator Ballistic Simulated Bifurcation Algorithm (bSBA) delivering **85.3x speedup** over classical Simulated Annealing; 2D variational QAOA energy landscape optimization reaching $0.892$ ground-state approximation ratio. | [**`Quantum-QUBO-NPU-Optimization`**](https://github.com/yagneshkumarkoduru/Quantum-QUBO-NPU-Optimization) |
+| **Active Hydro-Suspension** | Mechatronics & Active Control | Finite-Horizon Preview Model Predictive Control (Preview NMPC) with active LiDAR lookahead horizon ($120\text{ ms}$) and strict actuator stroke ($|z_s - z_u| \le 40\text{ mm}$) / force constraints; **33.0% RMS vertical acceleration reduction** ($1.31 \to 0.88\text{ m/s}^2$). | [**`Robotic-Hydro-Suspension`**](https://github.com/yagneshkumarkoduru/Robotic-Hydro-Suspension) |
+| **Robust DC Motor Regulation** | Modern & Non-Linear Control | Super-Twisting Second-Order Sliding Mode Control (STA-2SMC) with High-Gain Linear Extended State Observer (LESO) for chattering-free sensorless disturbance rejection; **85.8% disturbance sag reduction** ($14.8 \to 2.1\text{ rad/s}$) and **94.2% control chattering reduction**. | [**`Robust-DC-Motor-Control`**](https://github.com/yagneshkumarkoduru/Robust-DC-Motor-Control) |
+| **Edge Food Vision & XAI** | Safe Edge Deep Learning | Distribution-free split-conformal risk control with **95.0% provable coverage guarantee** (average set size $1.28$ classes); Pruning-Aware INT8 Quantization (PAQ) achieving **40.0% GFLOPs reduction**, **75.0% memory compression**, and **3.2x CPU speedup**. | [**`Edge-Food-Vision-ResNet50`**](https://github.com/yagneshkumarkoduru/Edge-Food-Vision-ResNet50) |
+| **Traffic Sign Perception** | Autonomous Vehicle Vision | Differentiable Spatial Transformer Networks (STN) for real-time affine pose rectification on GTSRB (**99.33% test accuracy**); Corrupted-GTSRB adverse weather benchmark proving **+17.7% fog accuracy margin** and **+27.2% adversarial FGSM noise resistance**. | [**`Autonomous-Traffic-Sign-Perception`**](https://github.com/yagneshkumarkoduru/Autonomous-Traffic-Sign-Perception) |
 
 ---
 
@@ -53,11 +53,12 @@ I believe autonomous physical agents cannot rely solely on black-box neural netw
   Silicon & Architectures: Xilinx Kria KV260 (Zynq UltraScale+ MPSoC), ARM Cortex-M (STM32),
                           CAN Bus (ISO 11898), SPI, I2C, UART, FreeRTOS
   Languages & HDL       : SystemVerilog, Verilog, C/C++, Python, TypeScript, MATLAB/Simulink
-  Control & Dynamics    : State-Space Modeling, LQR (CARE), Integral Sliding Mode Control (ISMC),
-                          Nonlinear Disturbance Observers (NDOB), Extended Kalman Filter (EKF),
-                          Skyhook Damping, Stribeck Friction, Bode/Nyquist Stability Analysis
-  AI & Optimization     : PyTorch, Spiking Neural Networks (LIF), Post-Training INT8 Quantization,
-                          Grad-CAM, Bayesian MC-Dropout, QUBO Formulation, Qiskit QAOA, ONNX
+  Control & Dynamics    : Super-Twisting 2-SMC, Preview Model Predictive Control (NMPC),
+                          Linear Extended State Observer (LESO), LQR (CARE), Integral SMC,
+                          Nonlinear Disturbance Observers (NDOB), Extended Kalman Filter (EKF)
+  AI & Optimization     : Conformal Risk Control, Spatial Transformer Networks (STN),
+                          Spiking Neural Networks (LIF + STDP), Post-Training INT8 Quantization,
+                          Ballistic Simulated Bifurcation (bSBA), Polyhedral Tiling, Qiskit QAOA
   Verification & Infra  : Cocotb, VCD Waveform Analysis, Git, Linux, CMake, Pytest, SciPy, NumPy
 ```
 
@@ -65,7 +66,7 @@ I believe autonomous physical agents cannot rely solely on black-box neural netw
 
 ## 📬 Connect
 
-- **Portfolio Website:** [yagnesh-portfolio-eight.vercel.app](https://yagnesh-portfolio-eight.vercel.app)
+- **Portfolio Website:** [yagneshkumarkoduru.vercel.app](https://yagneshkumarkoduru.vercel.app/)
 - **Email:** [yagneshkumarkoduru@gmail.com](mailto:yagneshkumarkoduru@gmail.com)
 - **GitHub:** [@yagneshkumarkoduru](https://github.com/yagneshkumarkoduru)
 - **Location:** India
