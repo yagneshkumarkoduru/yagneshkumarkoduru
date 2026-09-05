@@ -11,7 +11,7 @@
 
 ## 🔭 About My Work
 
-I work on the physical boundary where compute meets real dynamics—specifically, designing domain-specific accelerators, control laws, and optimization compilers so that autonomous physical systems can operate under real-time constraints, strict power envelopes, and sensor uncertainty.
+I work on the physical boundary where compute meets real dynamics - specifically, designing domain-specific accelerators, control laws, and optimization compilers so that autonomous physical systems can operate under real-time constraints, strict power envelopes, and sensor uncertainty.
 
 Most of my time is spent thinking about the full vertical stack: deriving differential equations and discrete optimization objectives, converting them into hardware-aware training pipelines, translating microarchitectures into synthesizable RTL, closing timing in EDA tools, and designing PCB boards and physical test fixtures.
 
