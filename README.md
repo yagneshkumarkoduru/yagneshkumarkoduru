@@ -19,13 +19,6 @@ I believe autonomous physical agents cannot rely solely on black-box neural netw
 
 ---
 
-
-
-- **Hardware-in-the-Loop Evidence**: We validate our systems across cycle-accurate simulations, deterministic fault-injection harnesses, and hardware-in-the-loop (HIL) testbenches before deployment on physical actuators.
-- **Systems Architecture**: We are co-designing reconfigurable dataflow fabrics, real-time Cortex-M/FPGA telemetry pipelines, and low-latency safety cores to bridge the gap between high-level intelligence and physical execution.
-
----
-
 ## 🔬 Research Systems & Implementations
 
 | System | Focus Area | Core Theoretical & Empirical Highlights | Repository |
