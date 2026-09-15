@@ -1,4 +1,4 @@
-# Yagnesh Kumar Koduru
+# Koduru Yagnesh Kumar
 
 **Researcher**
 
