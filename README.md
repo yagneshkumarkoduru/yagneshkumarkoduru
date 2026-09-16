@@ -41,7 +41,7 @@ I believe autonomous physical agents cannot rely solely on black-box neural netw
                           Xilinx Vivado (xsim, RTL Synthesis, Implementation, Timing Closure)
   PCB & Hardware Design : Altium Designer (Multi-Layer High-Speed Routing, Controlled Impedance,
                           Differential Signal Integrity), Digital Oscilloscopes, Logic Analyzers
-  Silicon & Architectures: Xilinx Kria KV260 (Zynq UltraScale+ MPSoC), ARM Cortex-M (STM32),
+  Silicon & Architectures: FPGA SoC platforms (Zynq UltraScale+ MPSoC), ARM Cortex-M (STM32),
                           CAN Bus (ISO 11898), SPI, I2C, UART, FreeRTOS
   Languages & HDL       : SystemVerilog, Verilog, C/C++, C# (.NET 9), Python, TypeScript, MATLAB/Simulink
   Control & Dynamics    : Super-Twisting 2-SMC, Preview Model Predictive Control (NMPC),
