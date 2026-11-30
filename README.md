@@ -30,3 +30,9 @@ Timing determinism, memory locality, and physical safety are co-designed from RT
 ## Toolkit
 
 SystemVerilog, Verilog, C/C++, Python, TypeScript. FPGA workflows on ECP5 with open-source CAD (Yosys, nextpnr, Icarus). PyTorch, Qiskit, Amazon Braket. Conformal prediction, QUBO formulation, sliding-mode control, polyhedral compilation.
+
+---
+
+The text of this README is licensed under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (see [LICENSE](LICENSE)).
+Each linked repository carries its own license.

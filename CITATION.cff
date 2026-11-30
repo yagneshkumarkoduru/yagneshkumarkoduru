@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you reuse text from this profile README, please attribute it as below."
+type: software
+title: "GitHub profile README of Yagnesh Kumar Koduru"
+authors:
+  - family-names: "Koduru"
+    given-names: "Yagnesh Kumar"
+repository-code: "https://github.com/yagneshkumarkoduru/yagneshkumarkoduru"
+license: "CC-BY-4.0"
